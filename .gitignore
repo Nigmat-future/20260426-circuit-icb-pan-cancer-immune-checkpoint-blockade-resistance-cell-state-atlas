@@ -40,3 +40,9 @@ results/tables/publish_v1/*.scores.tsv
 results/tables/publish_v1/publish_v1_all_scores.tsv
 results/tables/publish_v1/validation/generalization_*.tsv
 manuscript/figures/fig5_stability_generalization.*
+
+# revision_2026-12: data and outputs are created locally
+revision_2026-12/**/data_raw/
+revision_2026-12/**/results/
+revision_2026-12/revision/figures*/
+revision_2026-12/revision/manuscript/

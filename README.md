@@ -6,9 +6,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Workflow: Snakemake](https://img.shields.io/badge/Workflow-Snakemake-brightgreen.svg)](https://snakemake.readthedocs.io/)
 
-This repository contains the code and result tables for the manuscript
+## December 2026 update
 
-> Rahim N. *CIRCUIT-ICB: NMF-based discovery of malignant cell states predicting immune checkpoint blockade resistance in melanoma.* Manuscript under review at *Bioinformatics*.
+The pooled results described further down did not hold up. Under a pre-specified plan, STATE_01 and STATE_05 failed to replicate in 191 external melanoma patients (Liu 2019, Gide 2019), and most of the original pooled AUROC came from differences between the two discovery cohorts in response rate and score level. The revised analysis, with its own README, is in [`revision_2026-12/`](revision_2026-12/). The rest of this page describes the original pooled analysis, frozen at commit `d59b20d`, which the revision starts from.
+
+This repository contains the code and result tables for the earlier, unpublished version of the manuscript
+
+> Rahim N. *CIRCUIT-ICB: NMF-based discovery of malignant cell states predicting immune checkpoint blockade resistance in melanoma.*
 
 The manuscript source is [`manuscript/manuscript.md`](manuscript/manuscript.md). Every number in the main text and tables can be traced to a file under [`results/tables/melanoma_only/`](results/tables/melanoma_only/) (see the mapping below).
 
@@ -88,6 +92,7 @@ examples/            toy inputs for the smoke test
 manuscript/          manuscript source, supplementary manifest, cover letter summary
 results/tables/      melanoma_only/ holds every table behind the manuscript
 scripts/             numbered pipeline steps (30 = manuscript analysis, 40-41 = figures and docx)
+revision_2026-12/    external validation, pooling diagnostics and revised figures (December 2026)
 src/circuit_icb/     core package: NMF states, scoring, validation
 tests/               pytest unit tests
 workflow/Snakefile   Snakemake workflow (target `manuscript` reproduces the paper)
